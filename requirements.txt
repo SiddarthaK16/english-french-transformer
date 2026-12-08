@@ -1,0 +1,26 @@
+# Deep Learning
+tensorflow
+
+# Data Processing
+polars
+pyarrow
+numpy
+
+# Tokenization
+sentencepiece
+
+# Visualization
+matplotlib
+seaborn
+
+# Model Evaluation
+sacrebleu
+
+# Notebook Environment
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+pyyaml
+kaggle
